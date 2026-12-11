@@ -2,7 +2,7 @@
 
 **Programme:** BCA – Web Development
 
-## Q1. Design and Develop a Student Profile Webpage Using HTML and CSS
+##  Design and Develop a Student Profile Webpage Using HTML and CSS
 
 Design and develop a single-page Student Profile website using HTML and CSS. The webpage should display the student's personal information, profile photograph, educational qualifications, hobbies, interests and contact details in a structured, readable and visually appealing manner.
 
